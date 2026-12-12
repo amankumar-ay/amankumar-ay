@@ -1,5 +1,5 @@
 <h1 align="center">Aman Kumar Rav</h1>
-<p align="center"><strong>Software engineer · Artificial Intelligence · Data science</strong></p>
+<p align="center"><strong>Software engineer · Ai ML engineer · Data science</strong></p>
 <p align="center">Engineering intelligent solutions through code, research and innovation.</p>
 
 <p align="center">
